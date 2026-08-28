@@ -36,7 +36,7 @@ const FALLBACK: SiteContent = {
     "Youth leader, strategic thinker, and fashion enthusiast building a life around faith, people, ideas, and purposeful growth.",
   aboutText:
     "I am a youth leader, strategic thinker, and fashion enthusiast based in Uganda. My journey is driven by a deep passion for faith-centered service, youth empowerment, personal development, and staying informed about evolving fashion trends and contemporary culture. I believe in the power of community, the importance of mentorship, and the impact of strategic thinking in solving real-world challenges. Whether it's leading youth programs, analyzing fashion trends, or playing chess, I approach every endeavor with dedication and purpose.",
-  email: "andrewlumuli7@gmail.com",
+  email: "andrewlumuli8@gmail.com",
   location: "Kampala, Uganda",
 };
 
