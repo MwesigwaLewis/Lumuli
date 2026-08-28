@@ -888,7 +888,7 @@ export default function Home() {
                               name: e.target.value,
                             })
                           }
-                          placeholder="Your name"
+                          placeholder="Mwesigwa Lewis"
                         />
                       </label>
 
@@ -905,7 +905,7 @@ export default function Home() {
                               email: e.target.value,
                             })
                           }
-                          placeholder="you@example.com"
+                          placeholder="mwesigwalewis15@gmail.com"
                         />
                       </label>
                     </div>
@@ -923,7 +923,7 @@ export default function Home() {
                             whatsapp: e.target.value,
                           })
                         }
-                        placeholder="+256 ..."
+                        placeholder="+256 761 299 733"
                       />
                     </label>
 
@@ -940,7 +940,7 @@ export default function Home() {
                             message: e.target.value,
                           })
                         }
-                        placeholder="Tell me a little about what you have in mind..."
+                        placeholder="Contact Mwesigwa Lewis for such personal websites"
                       />
                     </label>
 
