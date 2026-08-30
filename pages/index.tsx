@@ -289,7 +289,7 @@ export default function Home() {
         <link
           rel="icon"
           type="image/jpeg"
-          href="/images/andrew.jpg"
+          href="/images/Lumuli Andrew.jpg"
         />
 
         <meta property="og:type" content="profile" />
@@ -303,7 +303,7 @@ export default function Home() {
         />
         <meta
           property="og:image"
-          content="/images/andrew.jpg"
+          content="/images/Lumuli Andrew.jpg"
         />
 
         <script
@@ -337,7 +337,7 @@ export default function Home() {
           <a href="#" className="brand-mark">
             <span className="brand-photo">
               <img
-                src="/images/andrew.jpg"
+                src="/images/Lumuli Andrew.jpg"
                 alt="Lumuli Andrew"
               />
             </span>

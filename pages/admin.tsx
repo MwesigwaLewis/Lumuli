@@ -580,7 +580,7 @@ export default function Admin() {
         <div className="admin-login-page">
           <div className="admin-login-image">
             <img
-              src="/images/andrew.jpg"
+              src="/images/Lumuli Andrew.jpg"
               alt="Lumuli Andrew"
             />
 
@@ -737,7 +737,7 @@ export default function Admin() {
         <div className="admin-sidebar-top">
           <div className="admin-user">
             <img
-              src="/images/andrew.jpg"
+              src="/images/Lumuli Andrew.jpg"
               alt="Lumuli Andrew"
             />
 
@@ -941,8 +941,8 @@ export default function Admin() {
 
                   <div className="admin-profile-preview">
                     <img
-                      src="/images/andrew.jpg"
-                      alt=""
+                      src="/images/Lumuli Andrew.jpg"
+                      alt="Lumuli Andrew"
                     />
 
                     <div>
