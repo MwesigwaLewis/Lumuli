@@ -180,7 +180,10 @@ export default function Home() {
   const [content, setContent] = useState<SiteContent>(FALLBACK);
   const [visibility, setVisibility] =
     useState<Visibility>(FALLBACK_VISIBILITY);
-  const [images, setImages] = useState<SiteImages>({});
+  const [images, setImages] = useState<SiteImages>({
+    heroPortrait: "/images/Lumuli Andrew.jpg",
+    aboutPhoto: "/images/exploring.png",
+  });
   const [loaded, setLoaded] = useState(false);
 
   const [form, setForm] = useState({
@@ -280,7 +283,7 @@ export default function Home() {
   }
 
   return (
-    <div className="min-h-screen bg-ink-950 text-sand-100 overflow-x-hidden">
+    <div className="public-site min-h-screen bg-ink-950 text-sand-100 overflow-x-hidden">
       <Head>
         <title>{content.heroTitle} — Purpose in Motion</title>
         <meta name="description" content={content.heroSubtitle} />
